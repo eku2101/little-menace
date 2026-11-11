@@ -2,3 +2,9 @@
 *.tar.gz
 __pycache__/
 verification/
+desktop/*.exe
+desktop/*.log
+desktop/self-test.txt
+desktop/last-error.txt
+/little-menace-windows.zip
+prototype-photos/*.exe

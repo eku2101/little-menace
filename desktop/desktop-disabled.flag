@@ -1,0 +1,5 @@
+Little Menace is intentionally disabled.
+
+The desktop executable exits before opening any windows while this file exists
+beside LittleMenace.exe. Keep this file in place until you choose to use the
+desktop companion again. The browser demo is independent of this setting.

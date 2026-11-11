@@ -1,0 +1,44 @@
+LITTLE MENACE — WINDOWS DESKTOP COMPANION
+
+CURRENT STATUS: DISABLED
+Little Menace has been stopped and its Desktop shortcut removed.
+The desktop-disabled.flag file beside LittleMenace.exe prevents it from opening.
+The app and source are preserved for later. There is no automatic startup entry.
+
+ONLY IF YOU CHOOSE TO RE-ENABLE IT LATER
+Remove desktop-disabled.flag, then double-click LittleMenace.exe.
+When enabled, the buddy floats above your apps near the lower-right corner.
+
+CONTROLS
+Tap the character: it reacts, disappears, and returns after 5–10 seconds.
+Tap three times quickly: extra drama.
+Drag the character: move it to another spot.
+Click the little ... button: open controls.
+Right-click the buddy: open its quick menu.
+The notification-area icon also provides controls, return, pause, and quit.
+
+CUSTOMIZE
+Pick Cat, Vampire / Edward, or Ghost. Give it a name.
+Use my own image loads your artwork for the current run.
+Mischief below 60: a gentle nudge after eight seconds without a tap.
+Mischief 60 or above + eight seconds without a tap + quiet off: a prank.
+Quiet mode: quiet company; no pranks or sound.
+Sound starts off. If enabled, pranks can play a short, soft tune.
+Pause freezes movement and behavior timers. Resume continues them.
+Quit ends the app completely. Nothing is added to Windows startup.
+
+WHAT THIS VERSION DOES
+It really lives in its own transparent floating desktop window.
+Pranks include running across the screen, a dismissible original meme card,
+and dramatic speech bubbles. Meme cards close after six seconds.
+The app does not close your real tabs, edit files, open YouTube, or change volume.
+Settings and custom artwork reset when you quit and reopen.
+
+SOURCE
+Behavior.cs: the combined-trigger rules.
+BuddyArt.cs: the character drawings and expressions.
+LittleMenace.cs: the window, mouse events, timer, controls, and pranks.
+build.ps1: rebuilds the executable using Windows' .NET Framework compiler.
+
+This is the native desktop companion to the existing browser playground and map.
+The webpage remains useful for explaining the interaction to your class.

@@ -1,4 +1,10 @@
-LITTLE MENACE — YOUR PROJECT DEMO
+LITTLE MENACE — YOUR PROJECT DEMO AND ARCHIVED DESKTOP COMPANION
+
+DESKTOP STATUS: DISABLED
+The Windows companion is stopped. Its Desktop shortcut has been removed.
+desktop/desktop-disabled.flag prevents the current executable from opening.
+The browser demo below remains separate and can be opened manually.
+See README.md for the repository guide and desktop/START-HERE.txt for the native app.
 
 OPEN IT
 Open dist/index.html in a browser. The downloaded ZIP has index.html at its top level.
@@ -44,7 +50,7 @@ Notes and reflections stay on screen until reloading; copy any writing you want 
 The reset control resets the buddy and pretend tabs, while preserving typed notes and reflection.
 
 NEXT VERSION IDEAS
-Add one new prank or another character before attempting a desktop companion.
+The native Windows companion now lives in desktop/ and is saved for later use.
 Ask a classmate how they felt when the buddy disappeared and returned.
 Adjust the delay, not only the visual design, based on their reaction.
 
