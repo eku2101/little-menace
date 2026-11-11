@@ -1,0 +1,51 @@
+LITTLE MENACE — YOUR PROJECT DEMO
+
+OPEN IT
+Open dist/index.html in a browser. The downloaded ZIP has index.html at its top level.
+Choose a character, give it a name, and change the mischief slider.
+Use the Interaction map tab to see the states. Use Build it for the steps and source viewer.
+
+THE FIRST FIVE THINGS TO TRY
+1. Leave the buddy alone for eight seconds at the default 65% mischief.
+2. Click Try a prank three times to preview the dash, meme, and pretend-tab theft.
+3. Tap the buddy once; it reacts, disappears, and returns after 5–10 seconds.
+4. Set mischief to 100 and turn Quiet mode on. Quiet mode wins.
+5. Upload a drawing or choose the vampire. Rename it to make it your own.
+
+CODE FILES
+index.html: the structure and text of the interface.
+styles.css: colors, responsive layout, and motion.
+logic.js: input combinations and rule priorities. Start reading here.
+app.js: event listeners, state, SVG characters, pranks, and the timer.
+source-code.js: a packaged copy of the code for the built-in viewer.
+
+EDITING
+Open the files in a code editor. Save a change, then refresh the browser.
+Try changing CHAOS_THRESHOLD or IDLE_SECONDS in logic.js first.
+Edit speech bubbles in app.js or colors at the top of styles.css.
+The website's source viewer shows the packaged version. Your code editor always shows your current files.
+
+OPTIONAL DEVELOPER COMMANDS (from the full project folder)
+node --test test-logic.cjs
+node prepare.cjs
+python package.py
+node serve.cjs
+
+CHECK-IN MATERIAL
+Capture the Interaction map, describe the combined trigger, and reflect on your own testing.
+The Build it tab contains a sample paragraph and four experiments. Rewrite the paragraph using your own observations.
+
+SCOPE
+This is a webpage prototype. It affects its pretend desktop, not real browser tabs or other applications.
+It uses original meme cards and a short, quiet synthesized tune rather than opening YouTube or changing computer volume.
+Sound starts off and is controlled by a toggle. Quiet and Pause suppress it.
+The buddy can use your image for the current visit. Settings and uploaded artwork are not saved after reloading.
+Notes and reflections stay on screen until reloading; copy any writing you want to keep.
+The reset control resets the buddy and pretend tabs, while preserving typed notes and reflection.
+
+NEXT VERSION IDEAS
+Add one new prank or another character before attempting a desktop companion.
+Ask a classmate how they felt when the buddy disappeared and returned.
+Adjust the delay, not only the visual design, based on their reaction.
+
+No external libraries are required by the demo. Character artwork is drawn in code.

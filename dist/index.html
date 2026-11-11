@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="description" content="Meet Little Menace, a customizable screen buddy. Explore how combined inputs turn companionship into a little playful chaos.">
+  <title>Little Menace · Designing for Feeling</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#playground" class="brand" aria-label="Little Menace home"><span class="brand-mark" aria-hidden="true">m<span>✦</span></span>little menace<span class="version">FEELING LAB / 01</span></a>
+    <nav aria-label="Main navigation">
+      <button class="nav-link active" data-view="playground" aria-current="page">Playground</button>
+      <button class="nav-link" data-view="map">Interaction map</button>
+      <button class="nav-link" data-view="build">Build it <span aria-hidden="true">↗</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="playground-view" class="view">
+      <div class="intro">
+        <div><p class="eyebrow"><span class="tiny-star">✳</span> YOUR VERY OWN LOVABLE DISTRACTION</p><h1>A little company.<br>A little <span class="scribble">chaos.</span></h1></div>
+        <div class="intro-note"><span class="note-star" aria-hidden="true">✷</span><p>Make a buddy. Give it a personality.<br>Try to get some work done.</p><span class="handwritten">what could possibly go wrong?</span></div>
+      </div>
+
+      <div class="play-layout">
+        <div class="play-left">
+          <section class="desktop" aria-label="Pretend desktop playground">
+            <div class="desktop-bar"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span>my very productive desktop</span><span class="sandbox-tag">PLAY SPACE</span></div>
+            <div id="stage" class="stage">
+              <div class="wallpaper-label">good intentions<br><em>live here.</em></div>
+              <div class="desktop-icons" aria-hidden="true"><span>▱<small>big ideas</small></span><span>▤<small>later, maybe</small></span></div>
+              <article class="work-window">
+                <div class="fake-tabs" role="tablist" aria-label="Pretend work tabs">
+                  <button class="fake-tab selected" id="tab-notes" data-worktab="notes" role="tab" aria-selected="true" aria-controls="work-content">✎ My notes</button>
+                  <button class="fake-tab" id="tab-research" data-worktab="research" role="tab" aria-selected="false" aria-controls="work-content">⌕ Research</button>
+                  <button class="fake-tab" id="tab-draft" data-worktab="draft" role="tab" aria-selected="false" aria-controls="work-content">▤ The draft</button>
+                </div>
+                <div id="work-content" class="work-content" role="tabpanel" aria-labelledby="tab-notes">
+                  <div class="document-label">TODAY'S MASTER PLAN</div><h2 id="document-title">Let's make something.</h2>
+                  <p id="document-description">One good idea. A little focus. Absolutely no distractions.</p>
+                  <label class="note-label" for="work-note">A space for your thoughts</label>
+                  <textarea id="work-note" spellcheck="false" placeholder="My big idea is…">Finish my project.\nDrink some water.\nKeep an eye on that cat.</textarea>
+                  <div class="doc-bottom"><span>✧ all ideas welcome</span><span id="word-count">17 words</span></div>
+                </div>
+              </article>
+              <div class="sticky-note" aria-hidden="true">focus time!<br><span>you've got this ♡</span></div>
+              <div id="prank-card" class="prank-card" hidden><button id="dismiss-prank" class="close-prank" aria-label="Dismiss meme">×</button><div id="meme-art" aria-hidden="true"></div><strong id="meme-heading">I WAS HELPING.</strong><span id="meme-caption">The help was not requested.</span></div>
+              <div id="buddy-wrap" class="buddy-wrap"><div id="speech" class="speech">I'm Miso. Your productivity is in excellent paws.</div><button id="buddy" class="buddy" aria-label="Tap Miso to make them react and take a break"><span id="buddy-art"></span></button><span class="buddy-shadow"></span></div>
+              <div id="away-card" class="away-card" hidden><span aria-hidden="true">☁</span><strong>A dramatic little exit.</strong><p id="away-countdown">Your buddy will be back in a few seconds.</p><button id="recall" class="text-button">Come back early ↩</button></div>
+              <span class="stage-label">A pretend desktop. Real little feelings.</span>
+            </div>
+            <div class="desktop-footer"><span class="state-pill"><i id="state-dot"></i><span id="state-label" role="status">Feeling cozy</span></span><div><button id="restore-tabs" class="text-button" hidden>Restore tabs</button><button id="try-prank" class="text-button">Try a prank <span aria-hidden="true">↗</span></button><button id="reset" class="icon-button" aria-label="Reset demo" title="Reset demo">↻</button></div></div>
+          </section>
+          <div class="play-caption"><span class="step-number">↖</span><p><strong>Give your buddy a tap.</strong> Expect a reaction, a dramatic exit, and an unannounced return.</p><button id="pause" class="pause-button" aria-pressed="false">Ⅱ Pause</button></div>
+          <div class="live-rule"><span class="eyebrow">WHAT'S HAPPENING</span><p id="rule-text">Miso is getting comfortable. Leave them alone for 8 seconds to see what happens.</p><button class="text-button" data-view="map">Follow the logic <span aria-hidden="true">→</span></button></div>
+        </div>
+
+        <aside class="controls" aria-label="Customize your buddy">
+          <div class="panel-title"><span class="eyebrow">01 / MEET YOUR MENACE</span><span aria-hidden="true">✧</span></div><h2>Small buddy.<br>Big personality.</h2>
+          <fieldset class="character-field"><legend>Pick your character</legend><div class="character-grid"><button class="character-choice selected" data-character="cat" aria-pressed="true"><span data-icon="cat" aria-hidden="true"></span>Cat</button><button class="character-choice" data-character="vampire" aria-pressed="false"><span data-icon="vampire" aria-hidden="true"></span>Vampire</button><button class="character-choice" data-character="ghost" aria-pressed="false"><span data-icon="ghost" aria-hidden="true"></span>Ghost</button></div></fieldset>
+          <label class="upload-label" for="image-upload"><span aria-hidden="true">＋</span><span id="upload-label-text">Or use your own character</span><input id="image-upload" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><p id="upload-message" class="small-note" role="status">PNG, JPG, WebP or GIF · up to 3 MB</p>
+          <label class="field-label" for="buddy-name">Give them a name</label><input id="buddy-name" class="name-input" type="text" value="Miso" maxlength="24" autocomplete="off">
+          <div class="divider"></div><div class="slider-heading"><label for="mischief">Mischief level</label><output id="mischief-value" for="mischief">65%</output></div><input id="mischief" type="range" min="0" max="100" value="65"><div class="range-labels"><span>Little angel</span><span>Absolute menace</span></div>
+          <label class="toggle-row" for="quiet"><span><strong>Quiet mode</strong><small>A little company, a little peace.</small></span><input id="quiet" type="checkbox" class="switch"></label>
+          <label class="toggle-row" for="sound"><span><strong>Sound effects</strong><small>A tiny tune with the trouble.</small></span><input id="sound" type="checkbox" class="switch"></label>
+          <div class="buddy-note"><span aria-hidden="true">♡</span><p>Even a menace needs boundaries.<br>Quiet mode always comes first.</p></div>
+        </aside>
+      </div>
+      <div class="feelings-strip"><span class="eyebrow">DESIGNED TO FEEL</span><span>companionship <i>→</i> surprise <i>→</i> mild frustration <i>→</i> “okay, I missed you”</span></div>
+    </section>
+
+    <section id="map-view" class="view" hidden>
+      <div class="page-intro"><p class="eyebrow">02 / THE INTERACTION MAP</p><h1>Little inputs.<br><span class="scribble">Bigger feelings.</span></h1><p>Follow a trigger through the buddy's state to its response. The highlighted state is happening now.</p></div>
+      <div class="map-layout">
+        <div class="map-canvas">
+          <div class="input-chips"><span>◉ Mischief <strong id="map-mischief">65%</strong></span><span>◉ Quiet <strong id="map-quiet">off</strong></span><span>◉ Sound <strong id="map-sound">off</strong></span><span>◷ Idle <strong id="map-idle">0s</strong></span></div>
+          <div class="flow-entry">START / BUDDY APPEARS</div><div class="flow-arrow" aria-hidden="true">↓</div>
+          <div class="map-node center-node" data-state="cozy"><span>01 / COZY</span><strong>“I'll keep you company.”</strong><p>Wander gently. Wait for a trigger.</p></div>
+          <div class="branch-label">CHECK QUIET MODE FIRST · OTHERWISE CHECK IDLE TIME + MISCHIEF</div>
+          <div class="flow-branches">
+            <div><div class="condition">Quiet ON · immediately <span>↓</span></div><div class="map-node" data-state="quiet"><span>02 / QUIET</span><strong>Read the room.</strong><p>Settle down. No pranks or sound.</p><em>Comfort / feeling understood</em></div></div>
+            <div><div class="condition">Quiet OFF + idle ≥ 8s + mischief &lt; 60 <span>↓</span></div><div class="map-node" data-state="bored"><span>03 / ATTENTION-SEEKING</span><strong>“Are we hanging out?”</strong><p>A small wander and a gentle nudge.</p><em>Affection / companionship</em></div></div>
+            <div><div class="condition">Quiet OFF + idle ≥ 8s + mischief ≥ 60 <span>↓</span></div><div class="map-node" data-state="mischief"><span>04 / MISCHIEVOUS</span><strong>Choose a little chaos.</strong><p>Dash, show a meme, or steal a pretend tab. Sound ON adds a tiny tune.</p><em>Surprise / amused frustration</em></div></div>
+          </div>
+          <div class="branch-label">TAP THE BUDDY FROM ANY VISIBLE STATE ↓</div>
+          <div class="reaction-flow"><div class="map-node" data-state="reacting"><span>05 / REACTING</span><strong>A dramatic response.</strong><p>One tap: startled. Three quick taps: deeply offended.</p><em>Delight / a little guilt</em></div><span class="flow-arrow" aria-hidden="true">→</span><div class="map-node" data-state="away"><span>06 / TAKING A BREAK</span><strong>“You'll miss me.”</strong><p>Disappear for a random 5–10 seconds. Return according to quiet mode.</p><em>Relief / anticipation</em></div></div>
+          <div class="return-loop">↩ RETURN TO COZY OR QUIET · REPEAT</div>
+          <p class="map-footnote">Quiet mode takes effect immediately. Pause freezes the clock. The random part is the prank and return time; the rules stay consistent.</p>
+        </div>
+        <aside class="map-sidebar"><span class="eyebrow">LIVE EVENT JOURNAL</span><h2>Why did it do that?</h2><p>Every change has a reason. Watch the inputs combine.</p><ol id="event-log" class="event-log" aria-label="Recent buddy events"></ol><button class="primary-button" data-view="playground">Back to the playground ↗</button></aside>
+      </div>
+      <div class="priority-note"><strong>Order matters.</strong><span>Pause → reaction / break → quiet mode → idle time + mischief. This prevents two competing behaviors from firing at once.</span></div>
+    </section>
+
+    <section id="build-view" class="view" hidden>
+      <div class="page-intro"><p class="eyebrow">03 / FROM IDEA TO INTERACTION</p><h1>Make it <span class="scribble">your own.</span></h1><p>A working first version, readable code, and a path from your idea to your check-in.</p><a class="primary-button" href="little-menace-source.zip" download>Download the project <span aria-hidden="true">↓</span></a></div>
+      <div class="build-layout"><div class="build-steps">
+        <article><span class="step-number">1</span><div><h2>Open your little world</h2><p>Download and unzip the project. Open <code>index.html</code> in your browser to play. Open the same folder in a code editor to change it. No installation or account is needed for the downloaded version.</p></div></article>
+        <article><span class="step-number">2</span><div><h2>Give it a face</h2><p>Choose a character or upload your own drawing in the Playground. For a permanent new character, add its artwork to <code>characterArt()</code> in <code>app.js</code>. Change colors, size, and motion in <code>styles.css</code>. Uploaded pictures last for the current visit.</p></div></article>
+        <article><span class="step-number">3</span><div><h2>Decide what it remembers</h2><p>The <code>state</code> object stores mischief, quiet mode, sound, idle time, and its current mode. An input updates a value; the rules decide the response. Start with two inputs before adding more.</p></div></article>
+        <article><span class="step-number">4</span><div><h2>Combine the triggers</h2><p>Read <code>logic.js</code> below. The key combination is <code>idle ≥ 8 seconds AND mischief ≥ 60 AND quiet mode is off</code>. Try changing the threshold to 40. How does the buddy feel now?</p></div></article>
+        <article><span class="step-number">5</span><div><h2>Make the response expressive</h2><p>In <code>doPrank()</code>, change a speech bubble, add an original meme, or invent a different animation. Keep <code>tapBuddy()</code> and <code>startBreak()</code> as the user's way to dismiss it. A return after 5–10 seconds creates anticipation.</p></div></article>
+        <article><span class="step-number">6</span><div><h2>Test the feeling, then tell the story</h2><p>Try the four experiments below. Ask someone when the buddy felt charming and when it became annoying. Share a screenshot of the map, one code condition, and a short reflection for your check-in.</p></div></article>
+      </div><aside class="files-panel"><p class="eyebrow">YOUR PROJECT FILES</p><div><code>index.html</code><p>The interface: desktop, controls, map, and guide.</p></div><div><code>styles.css</code><p>The appearance: colors, layout, characters, and motion.</p></div><div><code>logic.js</code><p>The rules: how combined inputs choose a state.</p></div><div><code>app.js</code><p>The behavior: events, timers, pranks, and reactions.</p></div><div><code>source-code.js</code><p>A generated copy of the code for this viewer. Not part of the buddy's logic.</p></div><div class="scope-note"><strong>Where this demo lives</strong><p>The buddy acts inside this webpage. Tab stealing and video cards are simulated; the sound is a short, soft tune. A companion that moves across other applications would be a separate desktop-app project.</p></div></aside></div>
+      <section class="code-section" aria-label="Project source code"><div class="section-heading"><div><p class="eyebrow">UNDER THE HOOD</p><h2>The actual code.</h2></div><button id="download-code" class="secondary-button">Download this file ↓</button></div><div class="code-tabs" role="tablist" aria-label="Source files"><button role="tab" aria-selected="true" data-source="logic.js" class="selected">logic.js</button><button role="tab" aria-selected="false" data-source="app.js">app.js</button><button role="tab" aria-selected="false" data-source="index.html">index.html</button><button role="tab" aria-selected="false" data-source="styles.css">styles.css</button></div><pre class="code-view" tabindex="0" aria-label="Selected file contents"><code id="source-code"></code></pre><p class="small-note">This viewer shows the packaged version. When editing your downloaded files, use your code editor to see your latest changes.</p></section>
+      <section class="experiment-section"><p class="eyebrow">FOUR EXPERIMENTS TO TRY</p><div class="experiment-grid"><article><span>01</span><h3>Find the threshold</h3><p>Set mischief to 59, then 60. Press “Try a prank” each time. What changes?</p></article><article><span>02</span><h3>Let quiet win</h3><p>Set mischief to 100 and quiet mode on. Try a prank. Does it respect the boundary?</p></article><article><span>03</span><h3>Tap, tap, tap</h3><p>Compare one tap with three taps within one second. Watch the exit and the random return.</p></article><article><span>04</span><h3>Notice the silence</h3><p>Turn sound on, trigger a prank, then switch quiet mode on. Audio follows the same boundary.</p></article></div></section>
+      <section class="checkin"><div><p class="eyebrow">YOUR MID-MODULE CHECK-IN</p><h2>A starting point for your reflection.</h2></div><div><p>“I'm making a customizable screen buddy that explores the line between companionship and interruption. Mischief level, quiet mode, and time without attention combine to determine its behavior. Tapping it causes a dramatic reaction and a temporary exit. My prototype includes a pretend desktop, and I'm still testing how long it should wait before causing trouble.”</p><label for="reflection">After you try it, add your own observation</label><textarea id="reflection" placeholder="It felt charming when… It started to annoy me when… Next I want to change…"></textarea><p class="small-note">Use this as a starting point and describe what you actually tested. This reflection stays on screen until you reload.</p></div></section>
+    </section>
+  </main>
+  <footer class="site-footer"><span><strong>little menace</strong> / a study in playful interruption</span><span>MSTU 5013 · Designing for Feeling <span aria-hidden="true">✳</span></span></footer>
+  <div id="announcement" class="sr-only" aria-live="polite"></div>
+  <script src="logic.js"></script><script src="source-code.js"></script><script src="app.js"></script>
+</body>
+</html>
